@@ -1,0 +1,14 @@
+body {
+    background-color: lightpink;
+    color: grey;
+    font-family: sans-serif;
+}
+
+h1 {
+    background-color: rgb(91, 194, 228);
+    padding: 20px;
+}
+
+h2 {
+    background-color: yellow;
+}
